@@ -65,6 +65,8 @@ export const opportunities = [
 export const insights = [
   {
     slug: "mozambique-strategic-minerals-decree-83-2026",
+    cover: "/mozambique-test-pit.webp",
+    coverCaption: "Rare earth test pit in Northern Mozambique",
     category: "Resources",
     date: "December 2026",
     title: "Mozambique's Strategic Minerals: From Resource Diplomacy to Industrial Investment",
@@ -191,6 +193,8 @@ export const insights = [
   },
   {
     slug: "tanzania-railway-lng-investment-frontier",
+    cover: "/tanzania-bridge.webp",
+    coverCaption: "Magufuli Bridge (credits: Xinhua News)",
     category: "Energy & Infrastructure",
     date: "November 2026",
     title: "Tanzania's Next Investment Frontier: Where Energy, Infrastructure and Global Capital Converge",

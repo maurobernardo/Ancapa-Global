@@ -9,9 +9,9 @@ const pub = path.resolve("public");
 const LIMIT = 290 * 1024;
 const kb = (n) => Math.round(n / 1024) + " KB";
 
-const photos = ["Fundo.webp", "artigo1.png", "the-mine.jpg", "nova.jpeg", "mozambique.jpeg", "powering.jpg", "sadc.jpeg", "ing0.jpeg", "lobito.jpg", "lng-2.jpeg", "lng-3.jpeg"];
+const photos = ["Fundo.webp", "artigo1.png", "the-mine.jpg", "nova.jpeg", "mozambique.jpeg", "powering.jpg", "sadc.jpeg", "ing0.jpeg", "lobito.jpg", "lng-2.jpeg", "lng-3.jpeg", "mozambique-test-pit.jpeg", "tanzania-bridge.png"];
 const logos = ["ancapa-logo.png", "ancapa-supply-logo.png", "ANCAPA_Energy_logo-removebg-preview.png", "ANCAPA_Resources_logo-removebg-preview.png", "ANCAPA_Digital_logo-removebg-preview.png", "ANCAPA_Capital_logo-removebg-preview.png", "ANCAPA_Infrastructure_logo-removebg-preview.png"];
-const covers = new Set(["artigo1.png", "the-mine.jpg", "nova.jpeg", "mozambique.jpeg", "powering.jpg", "sadc.jpeg", "ing0.jpeg", "lobito.jpg"]);
+const covers = new Set(["artigo1.png", "the-mine.jpg", "nova.jpeg", "mozambique.jpeg", "powering.jpg", "sadc.jpeg", "ing0.jpeg", "lobito.jpg", "mozambique-test-pit.jpeg", "tanzania-bridge.png"]);
 
 async function toWebp(srcBuf, out, { maxWidth, logo }) {
   let pipeline = sharp(srcBuf).rotate();
