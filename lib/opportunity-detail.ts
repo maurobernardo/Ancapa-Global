@@ -35,7 +35,7 @@ export const opportunityDetail: Record<string, {
       "A stated capital requirement.",
     ],
     engage: "We screen against those five points, then work on the gaps. Usually the gap is a missing buyer, an unfunded power line, or a sponsor who needs a U.S. technical partner. Once a project can stand up to diligence, we introduce equity and offtake partners.",
-    insights: ["mozambique-angola-critical-minerals", "africa-second-mining-boom", "critical-minerals-corridors", "lobito-corridor-investment-frontier"],
+    insights: ["mozambique-strategic-minerals-decree-83-2026", "mozambique-angola-critical-minerals", "africa-second-mining-boom", "critical-minerals-corridors"],
   },
   "resilient-logistics-caribbean": {
     platform: "infrastructure",

@@ -187,6 +187,12 @@ export default async function InsightArticle({ params }: { params: Promise<{ slu
                 {(block.img as { caption?: string }).caption && <figcaption className="mt-2.5 px-1 text-xs md:text-[.8rem] leading-5 text-slate-500 italic">{(block.img as { caption?: string }).caption}</figcaption>}
               </figure>}
               {block.p.map((par, pi) => <p key={pi} className={idx === 0 && pi === 0 ? "first-letter:text-6xl first-letter:font-bold first-letter:text-navy first-letter:mr-2 first-letter:float-left first-letter:leading-[0.85]" : undefined}>{par}</p>)}
+              {"table" in block && block.table && <div className="my-7 overflow-hidden rounded-2xl border border-slate-200">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-[#f7f5ef] text-navy"><tr>{block.table.head.map((h) => <th key={h} scope="col" className="px-4 py-3 font-semibold">{h}</th>)}</tr></thead>
+                  <tbody>{block.table.rows.map((r, ri) => <tr key={ri} className="border-t border-slate-200 align-top">{r.map((c, ci) => ci === 0 ? <th key={ci} scope="row" className="px-4 py-3 font-semibold text-navy md:w-2/5">{c}</th> : <td key={ci} className="px-4 py-3 leading-6 text-slate-600">{c}</td>)}</tr>)}</tbody>
+                </table>
+              </div>}
             </Reveal>
             {block.quote && <Reveal className="my-8 md:pl-6 md:border-l-2 border-gold transition-transform hover:translate-x-1">
               <p className="display text-2xl md:text-3xl leading-snug text-navy">{block.quote}</p>
