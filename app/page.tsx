@@ -54,7 +54,7 @@ export default function Home(){
       </div>
       <Link href="/insights" className="chip hidden md:inline-flex text-navy">All insights <ArrowRight className="h-4 w-4"/></Link>
     </div>
-    <div className="grid md:grid-cols-2 gap-5 mt-10">{insights.map((i,idx)=>{
+    <div className="grid md:grid-cols-2 gap-5 mt-10">{insights.slice(0,4).map((i,idx)=>{
       const featured = !!i.body;
       const body=<>
         <div className="relative -mx-7 -mt-7 mb-6 aspect-[2/1] overflow-hidden rounded-t-[1.75rem]">{i.cover ? <Image src={i.cover} alt={i.coverCaption || i.title} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover group-hover:scale-105 transition duration-500"/> : <CoverFallback />}</div>
@@ -73,6 +73,7 @@ export default function Home(){
           </Link>
         : <article key={i.slug} className="card p-7 flex flex-col">{body}</article>;
     })}</div>
+    <div className="mt-8 flex justify-center"><Link href="/insights" className="btn btn-light">View all {insights.length} articles <ArrowRight className="ml-2 h-4 w-4"/></Link></div>
   </section>
 
   <section id="partners" className="border-y border-slate-200"><div className="container py-20 grid md:grid-cols-3 gap-8">{[[Building,"Investors","Access curated opportunities and local execution support."],[Handshake,"Project sponsors","Shape credible investment propositions and connect with strategic capital."],[MapPinned,"Market partners","Build cross-border partnerships with grounded intelligence and execution capacity."]].map(([Icon,title,text]:any)=><div key={title} className="flex gap-5"><div className="h-11 w-11 rounded-xl bg-navy/5 text-navy flex items-center justify-center shrink-0"><Icon className="h-5 w-5"/></div><div><h3 className="font-semibold text-navy">{title}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{text}</p></div></div>)}</div></section>
