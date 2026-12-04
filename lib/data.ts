@@ -65,6 +65,8 @@ export const opportunities = [
 export const insights = [
   {
     slug: "g20-growth-agenda-industrialization-mozambique-angola",
+    cover: "/g20-miami-2026.webp",
+    coverCaption: "Credit: Miami Herald",
     category: "Policy & Investment",
     date: "December 4, 2026",
     title: "Beyond Resource Wealth: What the G20's Growth Agenda Means for Industrialization in Mozambique and Angola",
